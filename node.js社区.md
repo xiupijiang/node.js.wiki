@@ -1,4 +1,5 @@
 # [Node.js 中文网](http://nodejs.cn/)
+Node.js基金会长期投资于生态系统节点管理。
 # [NodeJS中文网](http://www.nodejs.net/)
 NodeJS中文网，NodeJS中文网专注于分享NodeJS知识，努力推进NodeJS在中国的应用和发展。
 # [CNode 社区](https://cnodejs.org/)
