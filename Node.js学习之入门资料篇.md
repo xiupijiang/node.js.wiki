@@ -1,0 +1,6 @@
+# [Node.js 教程 | 菜鸟教程](http://www.runoob.com/nodejs/nodejs-tutorial.html)
+# [Node.js教程](http://www.yiibai.com/nodejs/)
+# [七天学会NodeJS](https://nqdeng.github.io/7-days-nodejs/)
+# [Node.js 包教不包会](https://github.com/alsotang/node-lessons)
+# [Node.js API 中文版](http://nodeapi.ucdok.com/#/api/)
+# [node.js相关的中文文档及教程](https://cnodejs.org/topic/528c9a38d2b3893f2abb6eeb)
